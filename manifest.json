@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/akxshCloud/atlas-plugin-releases/main/logo.png",
     "versions": [
       {
+        "version": "0.23.0.0",
+        "changelog": "Browse: worlds (Anime, Cartoons, Comedy series, Kids and family, Classics, From books, From comics and manga, History and true stories), one home country per title, and search finds worlds, countries, decades, moods, studios and keywords (api 21).",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/akxshCloud/atlas-plugin-releases/releases/download/v0.23.0/atlas_0.23.0.0.zip",
+        "checksum": "8907AA2CBA6B1ABBCFF28A3327F27CEB",
+        "timestamp": "2026-11-29T16:10:15Z"
+      },
+      {
         "version": "0.22.2.0",
         "changelog": "Requests keep a title deleted for a bad copy while Radarr or Sonarr still want it. Upcoming shows only list episodes Sonarr will grab.",
         "targetAbi": "10.11.0.0",
