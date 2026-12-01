@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/akxshCloud/atlas-plugin-releases/main/logo.png",
     "versions": [
       {
+        "version": "0.25.0.0",
+        "changelog": "Room for a request (api 23): a request page can say when the server is short of room for new downloads, and about how much a title would take. Also sends a title's original language as 'original'.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/akxshCloud/atlas-plugin-releases/releases/download/v0.25.0/atlas_0.25.0.0.zip",
+        "checksum": "3BB92032E2313624DE341DB42D844A74",
+        "timestamp": "2026-12-01T10:49:47Z"
+      },
+      {
         "version": "0.24.0.0",
         "changelog": "A title's own language (Titles/{id}/Language), so Atlas starts on the original audio with English subtitles (api 22).",
         "targetAbi": "10.11.0.0",
