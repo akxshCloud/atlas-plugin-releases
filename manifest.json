@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/akxshCloud/atlas-plugin-releases/main/logo.png",
     "versions": [
       {
+        "version": "0.24.0.0",
+        "changelog": "A title's own language (Titles/{id}/Language), so Atlas starts on the original audio with English subtitles (api 22).",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/akxshCloud/atlas-plugin-releases/releases/download/v0.24.0/atlas_0.24.0.0.zip",
+        "checksum": "85EE04C55CF88A4A83B094A024CF3C24",
+        "timestamp": "2026-12-01T06:47:14Z"
+      },
+      {
         "version": "0.23.0.0",
         "changelog": "Browse: worlds (Anime, Cartoons, Comedy series, Kids and family, Classics, From books, From comics and manga, History and true stories), one home country per title, and search finds worlds, countries, decades, moods, studios and keywords (api 21).",
         "targetAbi": "10.11.0.0",
