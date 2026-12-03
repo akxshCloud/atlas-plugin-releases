@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/akxshCloud/atlas-plugin-releases/main/logo.png",
     "versions": [
       {
+        "version": "0.26.0.0",
+        "changelog": "What's finished is remembered with the time zone it was watched in, so days and times stay right after a trip.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/akxshCloud/atlas-plugin-releases/releases/download/v0.26.0/atlas_0.26.0.0.zip",
+        "checksum": "46484BC1BA2CC2619D06D63AA950848F",
+        "timestamp": "2026-12-03T09:19:39Z"
+      },
+      {
         "version": "0.25.1.0",
         "changelog": "A profile can only delete what it asked for and was given. Specials, waiting or 4K requests, and anything that was here first no longer count, and titles a profile can't see answer as if they aren't there.",
         "targetAbi": "10.11.0.0",
